@@ -1,20 +1,20 @@
 {
- "corte": "28/11/2026 09:23",
- "vendas_mes": 501153.14,
- "vendas_mes_bruto": 537348.79,
+ "corte": "29/11/2026 18:29",
+ "vendas_mes": 503653.14,
+ "vendas_mes_bruto": 539848.79,
  "correcao_mes": 36195.65,
  "vendas_mes_regra": "vendas do mês = itens pagos do mês menos a Correção (63644, 63740 e relançamento); o bruto fica em vendas_mes_bruto",
- "itens_mes": 77,
- "pedidos_mes": 76,
+ "itens_mes": 78,
+ "pedidos_mes": 77,
  "pagantes": 262,
- "ativos": 353,
- "mrr": 175192.75,
+ "ativos": 357,
+ "mrr": 176792.75,
  "assinaturas_ativas": 68,
  "assinaturas_sem_vigencia": 0,
  "v2": {
-  "corte": "28/11/2026 09:23",
+  "corte": "29/11/2026 18:29",
   "janela_dias": 30,
-  "janela_ini": "29/10/2026",
+  "janela_ini": "30/10/2026",
   "tipos": {
    "NOVO": {
     "n": 14,
@@ -22,9 +22,9 @@
     "valor": 267700.0
    },
    "RENOVACAO": {
-    "n": 15,
-    "itens": 15,
-    "valor": 122898.37
+    "n": 16,
+    "itens": 16,
+    "valor": 125398.37
    },
    "RECUPERACAO": {
     "n": 1,
@@ -56,8 +56,8 @@
    "n": 7,
    "valor": 95701.37
   },
-  "pedidos": 76,
-  "itens": 77,
+  "pedidos": 77,
+  "itens": 78,
   "contagem": "n = pedidos, itens = linhas de pedido; um pedido com plano e item de loja conta no tipo do plano e em OUTROS",
   "divergencias_fechamento": [
    {
@@ -68,23 +68,23 @@
   ],
   "fonte_fixo": "classificacao_vendas.json",
   "novo_se_pass_pago_nao_contasse": 0,
-  "cadastros_mes": 103,
+  "cadastros_mes": 112,
   "pass_mes": {
    "Convidado": {
-    "lancado": 139,
-    "usado": 50,
-    "cortesia": 139,
+    "lancado": 147,
+    "usado": 55,
+    "cortesia": 147,
     "pago": 0,
-    "de_cadastro_novo": 70,
-    "sem_uso": 89
+    "de_cadastro_novo": 73,
+    "sem_uso": 92
    },
    "Convite Founder": {
-    "lancado": 70,
-    "usado": 25,
-    "cortesia": 70,
+    "lancado": 80,
+    "usado": 27,
+    "cortesia": 80,
     "pago": 0,
-    "de_cadastro_novo": 16,
-    "sem_uso": 45
+    "de_cadastro_novo": 21,
+    "sem_uso": 53
    },
    "Membership Pass": {
     "lancado": 2,
@@ -97,60 +97,60 @@
    }
   },
   "funil": {
-   "leads": 244,
-   "agendou": 111,
+   "leads": 241,
+   "agendou": 109,
    "checkin": 80,
    "venda": 10,
-   "noshow": 19
+   "noshow": 17
   },
   "calor": {
-   "Quente": 112,
-   "Morno": 132,
+   "Quente": 117,
+   "Morno": 124,
    "Frio": 0,
    "Sem dado": 0
   },
   "noshow_club": {
-   "pessoas": 169,
+   "pessoas": 171,
    "reservas": 480,
-   "janela": "29/10/2026 a 28/11/2026 09:23"
+   "janela": "30/10/2026 a 29/11/2026 18:29"
   },
-  "funil_definicao": "lead = e-mail com cadastro (não staff, unidade Life Club) ou Pass lançado entre 29/10/2026 e o corte, sem plano pago vigente (fora Pass) em 29/10/2026",
-  "noshow_leads": "19 de 244 leads",
+  "funil_definicao": "lead = e-mail com cadastro (não staff, unidade Life Club) ou Pass lançado entre 30/10/2026 e o corte, sem plano pago vigente (fora Pass) em 30/10/2026",
+  "noshow_leads": "17 de 241 leads",
   "cadastros_sem_unidade": {
    "mes": 17,
-   "janela": 19,
+   "janela": 17,
    "criterio": "cadastro sem unit e sem origem lifeclub, não staff: não dá para saber a casa, fica fora da contagem"
   },
   "uso": {
    "Founder": {
     "membros": 88,
-    "checkins": 683,
+    "checkins": 676,
     "com_checkin": 62,
-    "media": 7.8
+    "media": 7.7
    },
    "Life Code": {
     "membros": 39,
-    "checkins": 264,
-    "com_checkin": 22,
-    "media": 6.8
+    "checkins": 252,
+    "com_checkin": 23,
+    "media": 6.5
    },
    "The One": {
-    "membros": 201,
-    "checkins": 1117,
-    "com_checkin": 137,
-    "media": 5.6
+    "membros": 202,
+    "checkins": 1110,
+    "com_checkin": 138,
+    "media": 5.5
    },
    "Serviços": {
-    "membros": 6,
+    "membros": 8,
     "checkins": 27,
     "com_checkin": 4,
-    "media": 4.5
+    "media": 3.4
    },
    "Outros (Partnership e Colaborador)": {
     "membros": 11,
-    "checkins": 8,
+    "checkins": 9,
     "com_checkin": 1,
-    "media": 0.7
+    "media": 0.8
    },
    "Outros": {
     "membros": 2,
@@ -159,9 +159,9 @@
     "media": 0.0
    },
    "Pass": {
-    "membros": 6,
-    "checkins": 4,
-    "com_checkin": 2,
+    "membros": 7,
+    "checkins": 5,
+    "com_checkin": 3,
     "media": 0.7
    }
   },
@@ -297,8 +297,8 @@
      "valor": 0.0
     },
     "RENOVACAO": {
-     "n": 0,
-     "valor": 0.0
+     "n": 1,
+     "valor": 2500.0
     },
     "RECUPERACAO": {
      "n": 0,
