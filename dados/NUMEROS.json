@@ -1,5 +1,5 @@
 {
- "corte": "07/12/2026 07:31",
+ "corte": "07/12/2026 08:29",
  "vendas_mes": 161400.0,
  "vendas_mes_bruto": 161400.0,
  "correcao_mes": 0.0,
@@ -7,12 +7,12 @@
  "itens_mes": 19,
  "pedidos_mes": 19,
  "pagantes": 259,
- "ativos": 356,
+ "ativos": 359,
  "mrr": 166492.75,
  "assinaturas_ativas": 65,
  "assinaturas_sem_vigencia": 0,
  "v2": {
-  "corte": "07/12/2026 07:31",
+  "corte": "07/12/2026 08:29",
   "janela_dias": 30,
   "janela_ini": "07/11/2026",
   "tipos": {
@@ -65,12 +65,12 @@
   "cadastros_mes": 43,
   "pass_mes": {
    "Convidado": {
-    "lancado": 71,
-    "usado": 45,
-    "cortesia": 71,
+    "lancado": 74,
+    "usado": 47,
+    "cortesia": 74,
     "pago": 0,
-    "de_cadastro_novo": 44,
-    "sem_uso": 26
+    "de_cadastro_novo": 46,
+    "sem_uso": 27
    },
    "Convite Founder": {
     "lancado": 32,
@@ -90,25 +90,25 @@
    }
   },
   "funil": {
-   "leads": 248,
+   "leads": 243,
    "agendou": 106,
    "checkin": 82,
    "venda": 12,
-   "noshow": 17
+   "noshow": 16
   },
   "calor": {
-   "Quente": 149,
-   "Morno": 99,
+   "Quente": 150,
+   "Morno": 93,
    "Frio": 0,
    "Sem dado": 0
   },
   "noshow_club": {
    "pessoas": 157,
-   "reservas": 441,
-   "janela": "07/11/2026 a 07/12/2026 07:31"
+   "reservas": 446,
+   "janela": "07/11/2026 a 07/12/2026 08:29"
   },
   "funil_definicao": "lead = e-mail com cadastro (não staff, unidade Life Club) ou Pass lançado entre 07/11/2026 e o corte, sem plano pago vigente (fora Pass) em 07/11/2026",
-  "noshow_leads": "17 de 248 leads",
+  "noshow_leads": "16 de 243 leads",
   "cadastros_sem_unidade": {
    "mes": 8,
    "janela": 20,
@@ -117,20 +117,20 @@
   "uso": {
    "Founder": {
     "membros": 86,
-    "checkins": 661,
+    "checkins": 671,
     "com_checkin": 59,
-    "media": 7.7
+    "media": 7.8
    },
    "Life Code": {
     "membros": 40,
-    "checkins": 225,
+    "checkins": 229,
     "com_checkin": 21,
-    "media": 5.6
+    "media": 5.7
    },
    "The One": {
     "membros": 205,
-    "checkins": 1088,
-    "com_checkin": 138,
+    "checkins": 1095,
+    "com_checkin": 139,
     "media": 5.3
    },
    "Serviços": {
@@ -152,10 +152,10 @@
     "media": 0.0
    },
    "Pass": {
-    "membros": 3,
-    "checkins": 3,
-    "com_checkin": 1,
-    "media": 1.0
+    "membros": 6,
+    "checkins": 5,
+    "com_checkin": 3,
+    "media": 0.8
    }
   },
   "vendedores": [
