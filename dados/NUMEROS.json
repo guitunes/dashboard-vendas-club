@@ -1,5 +1,5 @@
 {
- "corte": "07/12/2026 04:54",
+ "corte": "07/12/2026 05:21",
  "vendas_mes": 151600.0,
  "vendas_mes_bruto": 151600.0,
  "correcao_mes": 0.0,
@@ -7,12 +7,12 @@
  "itens_mes": 18,
  "pedidos_mes": 18,
  "pagantes": 258,
- "ativos": 355,
+ "ativos": 356,
  "mrr": 166492.75,
  "assinaturas_ativas": 65,
  "assinaturas_sem_vigencia": 0,
  "v2": {
-  "corte": "07/12/2026 04:54",
+  "corte": "07/12/2026 05:21",
   "janela_dias": 30,
   "janela_ini": "07/11/2026",
   "tipos": {
@@ -64,6 +64,14 @@
   "novo_se_pass_pago_nao_contasse": 1,
   "cadastros_mes": 43,
   "pass_mes": {
+   "Convidado": {
+    "lancado": 71,
+    "usado": 45,
+    "cortesia": 71,
+    "pago": 0,
+    "de_cadastro_novo": 44,
+    "sem_uso": 26
+   },
    "Convite Founder": {
     "lancado": 32,
     "usado": 4,
@@ -71,14 +79,6 @@
     "pago": 0,
     "de_cadastro_novo": 13,
     "sem_uso": 28
-   },
-   "Convidado": {
-    "lancado": 70,
-    "usado": 45,
-    "cortesia": 70,
-    "pago": 0,
-    "de_cadastro_novo": 44,
-    "sem_uso": 25
    },
    "Day Pass": {
     "lancado": 2,
@@ -90,14 +90,14 @@
    }
   },
   "funil": {
-   "leads": 247,
+   "leads": 248,
    "agendou": 106,
    "checkin": 82,
    "venda": 11,
    "noshow": 17
   },
   "calor": {
-   "Quente": 148,
+   "Quente": 149,
    "Morno": 99,
    "Frio": 0,
    "Sem dado": 0
@@ -105,10 +105,10 @@
   "noshow_club": {
    "pessoas": 157,
    "reservas": 439,
-   "janela": "07/11/2026 a 07/12/2026 04:54"
+   "janela": "07/11/2026 a 07/12/2026 05:21"
   },
   "funil_definicao": "lead = e-mail com cadastro (não staff, unidade Life Club) ou Pass lançado entre 07/11/2026 e o corte, sem plano pago vigente (fora Pass) em 07/11/2026",
-  "noshow_leads": "17 de 247 leads",
+  "noshow_leads": "17 de 248 leads",
   "cadastros_sem_unidade": {
    "mes": 7,
    "janela": 19,
@@ -152,10 +152,10 @@
     "media": 0.0
    },
    "Pass": {
-    "membros": 3,
+    "membros": 4,
     "checkins": 3,
     "com_checkin": 1,
-    "media": 1.0
+    "media": 0.8
    }
   },
   "vendedores": [
