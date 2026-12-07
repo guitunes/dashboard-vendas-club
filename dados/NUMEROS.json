@@ -1,156 +1,149 @@
 {
- "corte": "30/11/2026 23:59",
- "vendas_mes": 566199.14,
- "vendas_mes_bruto": 602394.79,
- "correcao_mes": 36195.65,
+ "corte": "07/12/2026 03:55",
+ "vendas_mes": 151600.0,
+ "vendas_mes_bruto": 151600.0,
+ "correcao_mes": 0.0,
  "vendas_mes_regra": "vendas do mês = itens pagos do mês menos a Correção (63644, 63740 e relançamento); o bruto fica em vendas_mes_bruto",
- "itens_mes": 85,
- "pedidos_mes": 83,
+ "itens_mes": 18,
+ "pedidos_mes": 18,
  "pagantes": 258,
- "ativos": 347,
- "mrr": 174092.75,
- "assinaturas_ativas": 67,
+ "ativos": 355,
+ "mrr": 166492.75,
+ "assinaturas_ativas": 65,
  "assinaturas_sem_vigencia": 0,
  "v2": {
-  "corte": "30/11/2026 23:59",
+  "corte": "07/12/2026 03:55",
   "janela_dias": 30,
-  "janela_ini": "31/10/2026",
+  "janela_ini": "07/11/2026",
   "tipos": {
    "NOVO": {
-    "n": 18,
-    "itens": 20,
-    "valor": 326400.0
-   },
-   "RENOVACAO": {
-    "n": 15,
-    "itens": 15,
-    "valor": 122898.37
-   },
-   "RECUPERACAO": {
-    "n": 2,
-    "itens": 2,
-    "valor": 11100.0
-   },
-   "PARCELA": {
-    "n": 39,
-    "itens": 39,
-    "valor": 105451.77
-   },
-   "OUTROS": {
-    "n": 1,
-    "itens": 1,
-    "valor": 349.0
-   },
-   "CORRECAO": {
-    "n": 2,
-    "itens": 2,
-    "valor": 36195.65
-   },
-   "ZERO": {
     "n": 6,
     "itens": 6,
+    "valor": 96700.0
+   },
+   "RENOVACAO": {
+    "n": 4,
+    "itens": 4,
+    "valor": 38500.0
+   },
+   "RECUPERACAO": {
+    "n": 0,
+    "itens": 0,
+    "valor": 0.0
+   },
+   "PARCELA": {
+    "n": 5,
+    "itens": 5,
+    "valor": 16400.0
+   },
+   "OUTROS": {
+    "n": 0,
+    "itens": 0,
+    "valor": 0.0
+   },
+   "CORRECAO": {
+    "n": 0,
+    "itens": 0,
+    "valor": 0.0
+   },
+   "ZERO": {
+    "n": 3,
+    "itens": 3,
     "valor": 0.0
    }
   },
   "upsell": {
-   "n": 7,
-   "valor": 95701.37
+   "n": 0,
+   "valor": 0.0
   },
-  "pedidos": 83,
-  "itens": 85,
+  "pedidos": 18,
+  "itens": 18,
   "contagem": "n = pedidos, itens = linhas de pedido; um pedido com plano e item de loja conta no tipo do plano e em OUTROS",
-  "divergencias_fechamento": [
-   {
-    "pedido": "63532",
-    "regra": "NOVO",
-    "fechamento": "RENOVACAO"
-   }
-  ],
+  "divergencias_fechamento": [],
   "fonte_fixo": "classificacao_vendas.json",
-  "novo_se_pass_pago_nao_contasse": 0,
-  "cadastros_mes": 112,
+  "novo_se_pass_pago_nao_contasse": 1,
+  "cadastros_mes": 43,
   "pass_mes": {
-   "Convidado": {
-    "lancado": 152,
-    "usado": 57,
-    "cortesia": 152,
-    "pago": 0,
-    "de_cadastro_novo": 73,
-    "sem_uso": 95
-   },
    "Convite Founder": {
-    "lancado": 83,
-    "usado": 25,
-    "cortesia": 83,
+    "lancado": 32,
+    "usado": 4,
+    "cortesia": 32,
     "pago": 0,
-    "de_cadastro_novo": 21,
-    "sem_uso": 58
+    "de_cadastro_novo": 13,
+    "sem_uso": 28
    },
-   "Membership Pass": {
+   "Convidado": {
+    "lancado": 70,
+    "usado": 45,
+    "cortesia": 70,
+    "pago": 0,
+    "de_cadastro_novo": 44,
+    "sem_uso": 25
+   },
+   "Day Pass": {
     "lancado": 2,
     "usado": 0,
     "cortesia": 0,
-    "pago": 0,
+    "pago": 2,
     "de_cadastro_novo": 1,
-    "pago_a_zero": 2,
     "sem_uso": 2
    }
   },
   "funil": {
-   "leads": 228,
-   "agendou": 103,
-   "checkin": 75,
-   "venda": 12,
-   "noshow": 18
+   "leads": 247,
+   "agendou": 106,
+   "checkin": 82,
+   "venda": 11,
+   "noshow": 17
   },
   "calor": {
-   "Quente": 117,
-   "Morno": 111,
+   "Quente": 148,
+   "Morno": 99,
    "Frio": 0,
    "Sem dado": 0
   },
   "noshow_club": {
-   "pessoas": 170,
-   "reservas": 477,
-   "janela": "31/10/2026 a 30/11/2026 23:59"
+   "pessoas": 157,
+   "reservas": 439,
+   "janela": "07/11/2026 a 07/12/2026 03:55"
   },
-  "funil_definicao": "lead = e-mail com cadastro (não staff, unidade Life Club) ou Pass lançado entre 31/10/2026 e o corte, sem plano pago vigente (fora Pass) em 31/10/2026",
-  "noshow_leads": "18 de 228 leads",
+  "funil_definicao": "lead = e-mail com cadastro (não staff, unidade Life Club) ou Pass lançado entre 07/11/2026 e o corte, sem plano pago vigente (fora Pass) em 07/11/2026",
+  "noshow_leads": "17 de 247 leads",
   "cadastros_sem_unidade": {
-   "mes": 16,
-   "janela": 16,
+   "mes": 7,
+   "janela": 19,
    "criterio": "cadastro sem unit e sem origem lifeclub, não staff: não dá para saber a casa, fica fora da contagem"
   },
   "uso": {
    "Founder": {
     "membros": 86,
-    "checkins": 673,
+    "checkins": 660,
     "com_checkin": 59,
-    "media": 7.8
+    "media": 7.7
    },
    "Life Code": {
     "membros": 40,
-    "checkins": 256,
-    "com_checkin": 23,
-    "media": 6.4
+    "checkins": 225,
+    "com_checkin": 21,
+    "media": 5.6
    },
    "The One": {
-    "membros": 199,
-    "checkins": 1101,
-    "com_checkin": 134,
-    "media": 5.5
+    "membros": 204,
+    "checkins": 1083,
+    "com_checkin": 138,
+    "media": 5.3
    },
    "Serviços": {
-    "membros": 8,
-    "checkins": 35,
+    "membros": 9,
+    "checkins": 37,
     "com_checkin": 6,
-    "media": 4.4
+    "media": 4.1
    },
    "Outros (Partnership e Colaborador)": {
     "membros": 11,
-    "checkins": 8,
+    "checkins": 6,
     "com_checkin": 1,
-    "media": 0.7
+    "media": 0.5
    },
    "Outros": {
     "membros": 2,
@@ -159,34 +152,34 @@
     "media": 0.0
    },
    "Pass": {
-    "membros": 1,
+    "membros": 3,
     "checkins": 3,
     "com_checkin": 1,
-    "media": 3.0
+    "media": 1.0
    }
   },
   "vendedores": [
    {
-    "nome": "Michele Dias",
+    "nome": "Pâmela Alvarenga",
     "NOVO": {
-     "n": 2,
-     "valor": 83400.0
+     "n": 1,
+     "valor": 30000.0
     },
     "RENOVACAO": {
-     "n": 8,
-     "valor": 73879.0
+     "n": 1,
+     "valor": 30000.0
     },
     "RECUPERACAO": {
-     "n": 1,
-     "valor": 9000.0
+     "n": 0,
+     "valor": 0.0
     },
     "PARCELA": {
-     "n": 5,
-     "valor": 12587.09
+     "n": 1,
+     "valor": 2800.0
     },
     "OUTROS": {
-     "n": 1,
-     "valor": 349.0
+     "n": 0,
+     "valor": 0.0
     },
     "CORRECAO": {
      "n": 0,
@@ -200,51 +193,20 @@
    {
     "nome": "Gabriel Galante",
     "NOVO": {
-     "n": 6,
-     "valor": 125700.0
+     "n": 1,
+     "valor": 30000.0
     },
     "RENOVACAO": {
+     "n": 3,
+     "valor": 8500.0
+    },
+    "RECUPERACAO": {
+     "n": 0,
+     "valor": 0.0
+    },
+    "PARCELA": {
      "n": 2,
-     "valor": 6000.0
-    },
-    "RECUPERACAO": {
-     "n": 0,
-     "valor": 0.0
-    },
-    "PARCELA": {
-     "n": 14,
-     "valor": 37834.63
-    },
-    "OUTROS": {
-     "n": 0,
-     "valor": 0.0
-    },
-    "CORRECAO": {
-     "n": 1,
-     "valor": 6195.65
-    },
-    "ZERO": {
-     "n": 4,
-     "valor": 0.0
-    }
-   },
-   {
-    "nome": "Pâmela Alvarenga",
-    "NOVO": {
-     "n": 6,
-     "valor": 101400.0
-    },
-    "RENOVACAO": {
-     "n": 4,
-     "valor": 40701.37
-    },
-    "RECUPERACAO": {
-     "n": 0,
-     "valor": 0.0
-    },
-    "PARCELA": {
-     "n": 10,
-     "valor": 27279.35
+     "valor": 7600.0
     },
     "OUTROS": {
      "n": 0,
@@ -255,46 +217,77 @@
      "valor": 0.0
     },
     "ZERO": {
-     "n": 1,
+     "n": 2,
      "valor": 0.0
     }
    },
    {
     "nome": "Isabela Félix",
     "NOVO": {
-     "n": 4,
-     "valor": 15900.0
+     "n": 2,
+     "valor": 35500.0
     },
     "RENOVACAO": {
-     "n": 1,
-     "valor": 2318.0
+     "n": 0,
+     "valor": 0.0
     },
     "RECUPERACAO": {
-     "n": 1,
-     "valor": 2100.0
+     "n": 0,
+     "valor": 0.0
     },
     "PARCELA": {
-     "n": 6,
-     "valor": 17472.0
+     "n": 0,
+     "valor": 0.0
     },
     "OUTROS": {
      "n": 0,
      "valor": 0.0
     },
     "CORRECAO": {
-     "n": 1,
-     "valor": 30000.0
+     "n": 0,
+     "valor": 0.0
     },
     "ZERO": {
      "n": 1,
+     "valor": 0.0
+    }
+   },
+   {
+    "nome": "Michele Dias",
+    "NOVO": {
+     "n": 0,
+     "valor": 0.0
+    },
+    "RENOVACAO": {
+     "n": 0,
+     "valor": 0.0
+    },
+    "RECUPERACAO": {
+     "n": 0,
+     "valor": 0.0
+    },
+    "PARCELA": {
+     "n": 2,
+     "valor": 6000.0
+    },
+    "OUTROS": {
+     "n": 0,
+     "valor": 0.0
+    },
+    "CORRECAO": {
+     "n": 0,
+     "valor": 0.0
+    },
+    "ZERO": {
+     "n": 0,
      "valor": 0.0
     }
    },
    {
     "nome": "André Bicalho Luz",
     "NOVO": {
-     "n": 0,
-     "valor": 0.0
+     "n": 2,
+     "valor": 1200.0
     },
     "RENOVACAO": {
      "n": 0,
@@ -305,39 +298,8 @@
      "valor": 0.0
     },
     "PARCELA": {
-     "n": 3,
-     "valor": 7478.7
-    },
-    "OUTROS": {
      "n": 0,
      "valor": 0.0
-    },
-    "CORRECAO": {
-     "n": 0,
-     "valor": 0.0
-    },
-    "ZERO": {
-     "n": 0,
-     "valor": 0.0
-    }
-   },
-   {
-    "nome": "Sem vendedor no Angular",
-    "NOVO": {
-     "n": 0,
-     "valor": 0.0
-    },
-    "RENOVACAO": {
-     "n": 0,
-     "valor": 0.0
-    },
-    "RECUPERACAO": {
-     "n": 0,
-     "valor": 0.0
-    },
-    "PARCELA": {
-     "n": 1,
-     "valor": 2800.0
     },
     "OUTROS": {
      "n": 0,
