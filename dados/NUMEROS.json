@@ -1,5 +1,5 @@
 {
- "corte": "07/12/2026 03:55",
+ "corte": "07/12/2026 04:54",
  "vendas_mes": 151600.0,
  "vendas_mes_bruto": 151600.0,
  "correcao_mes": 0.0,
@@ -12,7 +12,7 @@
  "assinaturas_ativas": 65,
  "assinaturas_sem_vigencia": 0,
  "v2": {
-  "corte": "07/12/2026 03:55",
+  "corte": "07/12/2026 04:54",
   "janela_dias": 30,
   "janela_ini": "07/11/2026",
   "tipos": {
@@ -105,7 +105,7 @@
   "noshow_club": {
    "pessoas": 157,
    "reservas": 439,
-   "janela": "07/11/2026 a 07/12/2026 03:55"
+   "janela": "07/11/2026 a 07/12/2026 04:54"
   },
   "funil_definicao": "lead = e-mail com cadastro (não staff, unidade Life Club) ou Pass lançado entre 07/11/2026 e o corte, sem plano pago vigente (fora Pass) em 07/11/2026",
   "noshow_leads": "17 de 247 leads",
