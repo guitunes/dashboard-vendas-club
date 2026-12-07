@@ -1,25 +1,25 @@
 {
- "corte": "07/12/2026 05:21",
- "vendas_mes": 151600.0,
- "vendas_mes_bruto": 151600.0,
+ "corte": "07/12/2026 07:26",
+ "vendas_mes": 161400.0,
+ "vendas_mes_bruto": 161400.0,
  "correcao_mes": 0.0,
  "vendas_mes_regra": "vendas do mês = itens pagos do mês menos a Correção (63644, 63740 e relançamento); o bruto fica em vendas_mes_bruto",
- "itens_mes": 18,
- "pedidos_mes": 18,
- "pagantes": 258,
+ "itens_mes": 19,
+ "pedidos_mes": 19,
+ "pagantes": 259,
  "ativos": 356,
  "mrr": 166492.75,
  "assinaturas_ativas": 65,
  "assinaturas_sem_vigencia": 0,
  "v2": {
-  "corte": "07/12/2026 05:21",
+  "corte": "07/12/2026 07:26",
   "janela_dias": 30,
   "janela_ini": "07/11/2026",
   "tipos": {
    "NOVO": {
-    "n": 6,
-    "itens": 6,
-    "valor": 96700.0
+    "n": 7,
+    "itens": 7,
+    "valor": 106500.0
    },
    "RENOVACAO": {
     "n": 4,
@@ -56,8 +56,8 @@
    "n": 0,
    "valor": 0.0
   },
-  "pedidos": 18,
-  "itens": 18,
+  "pedidos": 19,
+  "itens": 19,
   "contagem": "n = pedidos, itens = linhas de pedido; um pedido com plano e item de loja conta no tipo do plano e em OUTROS",
   "divergencias_fechamento": [],
   "fonte_fixo": "classificacao_vendas.json",
@@ -93,7 +93,7 @@
    "leads": 248,
    "agendou": 106,
    "checkin": 82,
-   "venda": 11,
+   "venda": 12,
    "noshow": 17
   },
   "calor": {
@@ -104,20 +104,20 @@
   },
   "noshow_club": {
    "pessoas": 157,
-   "reservas": 439,
-   "janela": "07/11/2026 a 07/12/2026 05:21"
+   "reservas": 441,
+   "janela": "07/11/2026 a 07/12/2026 07:26"
   },
   "funil_definicao": "lead = e-mail com cadastro (não staff, unidade Life Club) ou Pass lançado entre 07/11/2026 e o corte, sem plano pago vigente (fora Pass) em 07/11/2026",
   "noshow_leads": "17 de 248 leads",
   "cadastros_sem_unidade": {
-   "mes": 7,
-   "janela": 19,
+   "mes": 8,
+   "janela": 20,
    "criterio": "cadastro sem unit e sem origem lifeclub, não staff: não dá para saber a casa, fica fora da contagem"
   },
   "uso": {
    "Founder": {
     "membros": 86,
-    "checkins": 660,
+    "checkins": 661,
     "com_checkin": 59,
     "media": 7.7
    },
@@ -128,8 +128,8 @@
     "media": 5.6
    },
    "The One": {
-    "membros": 204,
-    "checkins": 1083,
+    "membros": 205,
+    "checkins": 1088,
     "com_checkin": 138,
     "media": 5.3
    },
@@ -152,18 +152,18 @@
     "media": 0.0
    },
    "Pass": {
-    "membros": 4,
+    "membros": 3,
     "checkins": 3,
     "com_checkin": 1,
-    "media": 0.8
+    "media": 1.0
    }
   },
   "vendedores": [
    {
     "nome": "Pâmela Alvarenga",
     "NOVO": {
-     "n": 1,
-     "valor": 30000.0
+     "n": 2,
+     "valor": 39800.0
     },
     "RENOVACAO": {
      "n": 1,
@@ -316,5 +316,5 @@
    }
   ]
  },
- "versao_molde": "a3f3ed00e294"
+ "versao_molde": "9e99b902e4c8"
 }
