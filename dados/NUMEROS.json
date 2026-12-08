@@ -1,25 +1,25 @@
 {
- "corte": "07/12/2026 08:29",
- "vendas_mes": 161400.0,
- "vendas_mes_bruto": 161400.0,
+ "corte": "08/12/2026 05:20",
+ "vendas_mes": 191400.0,
+ "vendas_mes_bruto": 191400.0,
  "correcao_mes": 0.0,
  "vendas_mes_regra": "vendas do mês = itens pagos do mês menos a Correção (63644, 63740 e relançamento); o bruto fica em vendas_mes_bruto",
- "itens_mes": 19,
- "pedidos_mes": 19,
+ "itens_mes": 21,
+ "pedidos_mes": 21,
  "pagantes": 259,
- "ativos": 359,
+ "ativos": 358,
  "mrr": 166492.75,
  "assinaturas_ativas": 65,
  "assinaturas_sem_vigencia": 0,
  "v2": {
-  "corte": "07/12/2026 08:29",
+  "corte": "08/12/2026 05:20",
   "janela_dias": 30,
-  "janela_ini": "07/11/2026",
+  "janela_ini": "08/11/2026",
   "tipos": {
    "NOVO": {
-    "n": 7,
-    "itens": 7,
-    "valor": 106500.0
+    "n": 8,
+    "itens": 8,
+    "valor": 136500.0
    },
    "RENOVACAO": {
     "n": 4,
@@ -47,8 +47,8 @@
     "valor": 0.0
    },
    "ZERO": {
-    "n": 3,
-    "itens": 3,
+    "n": 4,
+    "itens": 4,
     "valor": 0.0
    }
   },
@@ -56,29 +56,29 @@
    "n": 0,
    "valor": 0.0
   },
-  "pedidos": 19,
-  "itens": 19,
+  "pedidos": 21,
+  "itens": 21,
   "contagem": "n = pedidos, itens = linhas de pedido; um pedido com plano e item de loja conta no tipo do plano e em OUTROS",
   "divergencias_fechamento": [],
   "fonte_fixo": "classificacao_vendas.json",
   "novo_se_pass_pago_nao_contasse": 1,
   "cadastros_mes": 43,
   "pass_mes": {
-   "Convidado": {
-    "lancado": 74,
-    "usado": 47,
-    "cortesia": 74,
-    "pago": 0,
-    "de_cadastro_novo": 46,
-    "sem_uso": 27
-   },
    "Convite Founder": {
-    "lancado": 32,
-    "usado": 4,
-    "cortesia": 32,
+    "lancado": 35,
+    "usado": 6,
+    "cortesia": 35,
     "pago": 0,
     "de_cadastro_novo": 13,
-    "sem_uso": 28
+    "sem_uso": 29
+   },
+   "Convidado": {
+    "lancado": 75,
+    "usado": 46,
+    "cortesia": 75,
+    "pago": 0,
+    "de_cadastro_novo": 46,
+    "sem_uso": 29
    },
    "Day Pass": {
     "lancado": 2,
@@ -90,54 +90,54 @@
    }
   },
   "funil": {
-   "leads": 243,
-   "agendou": 106,
-   "checkin": 82,
+   "leads": 238,
+   "agendou": 105,
+   "checkin": 81,
    "venda": 12,
    "noshow": 16
   },
   "calor": {
-   "Quente": 150,
-   "Morno": 93,
+   "Quente": 144,
+   "Morno": 94,
    "Frio": 0,
    "Sem dado": 0
   },
   "noshow_club": {
    "pessoas": 157,
-   "reservas": 446,
-   "janela": "07/11/2026 a 07/12/2026 08:29"
+   "reservas": 429,
+   "janela": "08/11/2026 a 08/12/2026 05:20"
   },
-  "funil_definicao": "lead = e-mail com cadastro (não staff, unidade Life Club) ou Pass lançado entre 07/11/2026 e o corte, sem plano pago vigente (fora Pass) em 07/11/2026",
-  "noshow_leads": "16 de 243 leads",
+  "funil_definicao": "lead = e-mail com cadastro (não staff, unidade Life Club) ou Pass lançado entre 08/11/2026 e o corte, sem plano pago vigente (fora Pass) em 08/11/2026",
+  "noshow_leads": "16 de 238 leads",
   "cadastros_sem_unidade": {
-   "mes": 8,
+   "mes": 9,
    "janela": 20,
    "criterio": "cadastro sem unit e sem origem lifeclub, não staff: não dá para saber a casa, fica fora da contagem"
   },
   "uso": {
    "Founder": {
-    "membros": 86,
-    "checkins": 671,
+    "membros": 85,
+    "checkins": 666,
     "com_checkin": 59,
     "media": 7.8
    },
    "Life Code": {
     "membros": 40,
-    "checkins": 229,
+    "checkins": 226,
     "com_checkin": 21,
     "media": 5.7
    },
    "The One": {
-    "membros": 205,
-    "checkins": 1095,
-    "com_checkin": 139,
+    "membros": 207,
+    "checkins": 1091,
+    "com_checkin": 141,
     "media": 5.3
    },
    "Serviços": {
-    "membros": 9,
-    "checkins": 37,
+    "membros": 11,
+    "checkins": 36,
     "com_checkin": 6,
-    "media": 4.1
+    "media": 3.3
    },
    "Outros (Partnership e Colaborador)": {
     "membros": 11,
@@ -152,13 +152,44 @@
     "media": 0.0
    },
    "Pass": {
-    "membros": 6,
-    "checkins": 5,
-    "com_checkin": 3,
-    "media": 0.8
+    "membros": 2,
+    "checkins": 3,
+    "com_checkin": 1,
+    "media": 1.5
    }
   },
   "vendedores": [
+   {
+    "nome": "Gabriel Galante",
+    "NOVO": {
+     "n": 2,
+     "valor": 60000.0
+    },
+    "RENOVACAO": {
+     "n": 3,
+     "valor": 8500.0
+    },
+    "RECUPERACAO": {
+     "n": 0,
+     "valor": 0.0
+    },
+    "PARCELA": {
+     "n": 2,
+     "valor": 7600.0
+    },
+    "OUTROS": {
+     "n": 0,
+     "valor": 0.0
+    },
+    "CORRECAO": {
+     "n": 0,
+     "valor": 0.0
+    },
+    "ZERO": {
+     "n": 3,
+     "valor": 0.0
+    }
+   },
    {
     "nome": "Pâmela Alvarenga",
     "NOVO": {
@@ -187,37 +218,6 @@
     },
     "ZERO": {
      "n": 0,
-     "valor": 0.0
-    }
-   },
-   {
-    "nome": "Gabriel Galante",
-    "NOVO": {
-     "n": 1,
-     "valor": 30000.0
-    },
-    "RENOVACAO": {
-     "n": 3,
-     "valor": 8500.0
-    },
-    "RECUPERACAO": {
-     "n": 0,
-     "valor": 0.0
-    },
-    "PARCELA": {
-     "n": 2,
-     "valor": 7600.0
-    },
-    "OUTROS": {
-     "n": 0,
-     "valor": 0.0
-    },
-    "CORRECAO": {
-     "n": 0,
-     "valor": 0.0
-    },
-    "ZERO": {
-     "n": 2,
      "valor": 0.0
     }
    },
