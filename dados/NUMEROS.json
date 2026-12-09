@@ -1,5 +1,5 @@
 {
- "corte": "08/12/2026 05:20",
+ "corte": "09/12/2026 05:20",
  "vendas_mes": 191400.0,
  "vendas_mes_bruto": 191400.0,
  "correcao_mes": 0.0,
@@ -12,9 +12,9 @@
  "assinaturas_ativas": 65,
  "assinaturas_sem_vigencia": 0,
  "v2": {
-  "corte": "08/12/2026 05:20",
+  "corte": "09/12/2026 05:20",
   "janela_dias": 30,
-  "janela_ini": "08/11/2026",
+  "janela_ini": "09/11/2026",
   "tipos": {
    "NOVO": {
     "n": 8,
@@ -62,22 +62,22 @@
   "divergencias_fechamento": [],
   "fonte_fixo": "classificacao_vendas.json",
   "novo_se_pass_pago_nao_contasse": 1,
-  "cadastros_mes": 43,
+  "cadastros_mes": 47,
   "pass_mes": {
+   "Convidado": {
+    "lancado": 86,
+    "usado": 50,
+    "cortesia": 86,
+    "pago": 0,
+    "de_cadastro_novo": 49,
+    "sem_uso": 36
+   },
    "Convite Founder": {
     "lancado": 35,
     "usado": 6,
     "cortesia": 35,
     "pago": 0,
     "de_cadastro_novo": 13,
-    "sem_uso": 29
-   },
-   "Convidado": {
-    "lancado": 75,
-    "usado": 46,
-    "cortesia": 75,
-    "pago": 0,
-    "de_cadastro_novo": 46,
     "sem_uso": 29
    },
    "Day Pass": {
@@ -91,23 +91,23 @@
   },
   "funil": {
    "leads": 238,
-   "agendou": 105,
-   "checkin": 81,
-   "venda": 12,
+   "agendou": 107,
+   "checkin": 83,
+   "venda": 11,
    "noshow": 16
   },
   "calor": {
-   "Quente": 144,
-   "Morno": 94,
+   "Quente": 150,
+   "Morno": 88,
    "Frio": 0,
    "Sem dado": 0
   },
   "noshow_club": {
-   "pessoas": 157,
-   "reservas": 429,
-   "janela": "08/11/2026 a 08/12/2026 05:20"
+   "pessoas": 159,
+   "reservas": 430,
+   "janela": "09/11/2026 a 09/12/2026 05:20"
   },
-  "funil_definicao": "lead = e-mail com cadastro (não staff, unidade Life Club) ou Pass lançado entre 08/11/2026 e o corte, sem plano pago vigente (fora Pass) em 08/11/2026",
+  "funil_definicao": "lead = e-mail com cadastro (não staff, unidade Life Club) ou Pass lançado entre 09/11/2026 e o corte, sem plano pago vigente (fora Pass) em 09/11/2026",
   "noshow_leads": "16 de 238 leads",
   "cadastros_sem_unidade": {
    "mes": 9,
@@ -117,33 +117,33 @@
   "uso": {
    "Founder": {
     "membros": 85,
-    "checkins": 666,
+    "checkins": 682,
     "com_checkin": 59,
-    "media": 7.8
+    "media": 8.0
    },
    "Life Code": {
     "membros": 40,
-    "checkins": 226,
+    "checkins": 230,
     "com_checkin": 21,
-    "media": 5.7
+    "media": 5.8
    },
    "The One": {
     "membros": 207,
-    "checkins": 1091,
+    "checkins": 1100,
     "com_checkin": 141,
     "media": 5.3
    },
    "Serviços": {
-    "membros": 11,
-    "checkins": 36,
+    "membros": 10,
+    "checkins": 37,
     "com_checkin": 6,
-    "media": 3.3
+    "media": 3.7
    },
    "Outros (Partnership e Colaborador)": {
     "membros": 11,
-    "checkins": 6,
+    "checkins": 7,
     "com_checkin": 1,
-    "media": 0.5
+    "media": 0.6
    },
    "Outros": {
     "membros": 2,
@@ -152,10 +152,10 @@
     "media": 0.0
    },
    "Pass": {
-    "membros": 2,
+    "membros": 3,
     "checkins": 3,
     "com_checkin": 1,
-    "media": 1.5
+    "media": 1.0
    }
   },
   "vendedores": [
